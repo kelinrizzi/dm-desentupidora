@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Anton", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-brand-blue: #0ea5e9;
+  --color-brand-blue-dark: #0284c7;
+  --color-brand-blue-light: #e0f2fe;
+  --color-brand-navy: #0A2E50;
+  --color-brand-navy-dark: #061e35;
+  --color-brand-slate: #5c7e91;
+  --color-brand-slate-dark: #164E85;
+  --color-brand-slate-light: #f1f5f9;
+  --color-brand-accent: #FF6B00; /* Contrast orange for CTA indicators */
+}
+
+/* Base style resets and scroll transitions */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Custom classes matching the Bold Typography specification */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.service-banner {
+  background: linear-gradient(135deg, var(--color-brand-navy) 0%, var(--color-brand-slate-dark) 100%);
+}
+
+.text-accent {
+  color: var(--color-brand-accent);
+}
+
+.accent-orange {
+  background-color: var(--color-brand-accent);
+}
+
+.card-shadow {
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+

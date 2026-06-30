@@ -1,0 +1,8 @@
+{
+  "name": "DM Desentupidora",
+  "description": "Site profissional da DM Desentupidora com orçamento rápido via chat Inteligente, galeria de serviços, avaliações de clientes e formulário de contato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
